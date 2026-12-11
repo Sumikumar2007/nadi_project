@@ -1,0 +1,8 @@
+{
+  "name": "Remix NADI - DSA Learning Platform",
+  "description": "Understand the Logic. Visualize the Code. Interactive DSA animations, code playgrounds, and step-by-step algorithm visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

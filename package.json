@@ -1,0 +1,27 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build && node server.mjs",
+    "start": "node server.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist data/__pycache__ backend/__pycache__",
+    "lint": "node --check server.mjs && tsc --noEmit && python3 -m py_compile app.py gunicorn.conf.py backend/__init__.py backend/config.py backend/db.py backend/models.py backend/auth.py backend/executor.py backend/routes.py"
+  },
+  "dependencies": {
+    "@monaco-editor/loader": "^1.7.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
